@@ -2,7 +2,7 @@
 
 A small demo repository for practicing the pull request workflow.
 
-## Geting Started
+## Getting Started
 
 1. Clone this repository
 2. Make a change on a new branch
@@ -10,4 +10,4 @@ A small demo repository for practicing the pull request workflow.
 
 ## Contributing
 
-Contributions are welcome. Please open an issue before submiting a large change.
+Contributions are welcome. Please open an issue before submitting a large change.
